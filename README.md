@@ -1,5 +1,5 @@
 # Hey there! 👀
-I'm **FrostyDEV** — currently on my journey learning **Full-Stack Development**.  
+I'm **FrostyDEV** currently on my journey learning **Full-Stack Development**.  
 Along the way, I'm especially interested in **Java (Minecraft Plugins)**, **Python**, **Swift/Xcode** for **iOS game development**, and exploring **DevSecOps**.
 
 ### About Me
