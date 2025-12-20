@@ -15,7 +15,7 @@ Along the way, I'm especially interested in **Java (Minecraft Plugins)**, **Pyth
 
 ## GitHub Stats
 ![FrostyDEV GitHub Stats](https://stats-orpin-sigma.vercel.app/api?username=FrostyxAlien&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FrostyxAlien&layout=compact&theme=tokyonight)
+![Top Languages](https://stats-orpin-sigma.vercel.app/api/top-langs/?username=FrostyxAlien&layout=compact&theme=tokyonight)
 
 ## Contact / Links
 [![My Skills](https://skillicons.dev/icons?i=discord)](https://discord.com)
